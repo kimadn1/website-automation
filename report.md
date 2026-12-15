@@ -2,6 +2,6 @@
 
 | Site | URL | Status | Latency | Result |
 |---|---|---|---|---|
-| My Website | https://example.com | 200 | 60 ms | ✅ OK |
+| My Website | https://example.com | 200 | 80 ms | ✅ OK |
 
 ## Details
