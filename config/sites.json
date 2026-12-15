@@ -1,6 +1,6 @@
 {
   "sites": [
-    { "name": "My Website", "url": "https://www.aamirpaints.com", "expect_status": 200 }
+    { "name": "My Website", "url": "https://www.rapidqr.co//", "expect_status": 200 }
   ],
   "timeout_seconds": 15
 }
